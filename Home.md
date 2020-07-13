@@ -1,4 +1,4 @@
-TACO LOCO
+**TACO LOCO**
 
 Web service to calculate order totals for taco Loco
 
